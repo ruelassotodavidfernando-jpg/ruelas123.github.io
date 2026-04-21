@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gaming Zone PRO</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#0a0a0a;color:white;scroll-behavior:smooth}
+
+/* HEADER */
+header{
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.8);
+display:flex;
+justify-content:space-between;
+padding:15px;
+z-index:1000;
+}
+
+/* LOGO GLITCH */
+.logo{
+font-size:22px;
+color:#00ffc3;
+position:relative;
+animation:glitch 1s infinite;
+}
+
+@keyframes glitch{
+0%{text-shadow:2px 0 red;}
+50%{text-shadow:-2px 0 blue;}
+100%{text-shadow:2px 0 red;}
+}
+
+/* NAV */
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ffc3;
+}
+
+/* BANNER */
+.banner{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1542751371-adc38448a05e') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+animation:fadeIn 2s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(50px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+/* BOTONES */
+.btn{
+background:#00ffc3;
+padding:12px 25px;
+border:none;
+cursor:pointer;
+border-radius:8px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:#00cfa3;
+}
+
+/* SECCIÓN */
+.section{
+padding:80px;
+text-align:center;
+}
+
+/* TARJETAS */
+.card{
+background:#111;
+margin:20px;
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00ffc3;
+}
+
+/* SCROLL ANIMACIÓN */
+.reveal{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🎮 Gaming Zone</div>
+<nav>
+<a href="index.html">Inicio</a>
+<a href="juegos.html">Juegos</a>
+<a href="noticias.html">Noticias</a>
+<a href="contacto.html">Contacto</a>
+<a href="login.html">Login</a>
+</nav>
+</header>
+
+<div class="banner">
+<h1>Bienvenido al mundo gamer 🔥</h1>
+</div>
+
+<div class="section reveal">
+<h2>Explorar</h2>
+<a href="juegos.html"><button class="btn">Juegos</button></a>
+<a href="noticias.html"><button class="btn">Noticias</button></a>
+</div>
+
+<script>
+window.addEventListener("scroll",()=>{
+document.querySelectorAll(".reveal").forEach(el=>{
+if(el.getBoundingClientRect().top < window.innerHeight-100){
+el.classList.add("active");
+}
+});
+});
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Juegos</title>
+<style>
+body{background:#0a0a0a;color:white;font-family:Arial;text-align:center}
+.card{background:#111;margin:20px;padding:20px;border-radius:10px;transition:0.3s}
+.card:hover{transform:scale(1.05);box-shadow:0 0 15px #00ffc3}
+</style>
+</head>
+<body>
+
+<h1>🎮 Juegos Populares</h1>
+
+<div class="card">
+<h3>Counter Strike</h3>
+</div>
+
+<div class="card">
+<h3>PUBG</h3>
+</div>
+
+<div class="card">
+<h3>Apex Legends</h3>
+</div>
+
+<br>
+<a href="index.html">Volver</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Noticias</title>
+<style>
+body{background:#0a0a0a;color:white;text-align:center;font-family:Arial}
+.card{background:#111;margin:20px;padding:20px;border-radius:10px}
+</style>
+</head>
+<body>
+
+<h1>📰 Noticias Gamer</h1>
+
+<div class="card">
+<h2>Torneo de :contentReference[oaicite:1]{index=1}</h2>
+<p>Gran competencia internacional.</p>
+</div>
+
+<div class="card">
+<h2>Actualización de :contentReference[oaicite:2]{index=2}</h2>
+<p>Nuevos mapas y modos.</p>
+</div>
+
+<br>
+<a href="index.html">Volver</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contacto</title>
+<style>
+body{background:#0a0a0a;color:white;text-align:center;font-family:Arial}
+input,textarea{margin:10px;padding:10px;width:250px}
+button{background:#00ffc3;padding:10px;border:none}
+</style>
+</head>
+<body>
+
+<h1>📩 Contacto</h1>
+
+<input placeholder="Nombre"><br>
+<input placeholder="Correo"><br>
+<textarea placeholder="Mensaje"></textarea><br>
+
+<button>Enviar</button>
+
+<br><br>
+<a href="index.html">Volver</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body{background:#0a0a0a;color:white;text-align:center;font-family:Arial}
+input{margin:10px;padding:10px}
+button{background:#00ffc3;padding:10px;border:none}
+</style>
+</head>
+<body>
+
+<h1>🔐 Login Gamer</h1>
+
+<input id="user" placeholder="Usuario"><br>
+<input id="pass" type="password" placeholder="Contraseña"><br>
+
+<button onclick="login()">Entrar</button>
+
+<p id="msg"></p>
+
+<script>
+function login(){
+let u=user.value;
+let p=pass.value;
+
+if(u==="admin" && p==="1234"){
+msg.innerHTML="✅ Bienvenido gamer";
+}else{
+msg.innerHTML="❌ Error";
+}
+}
+</script>
+
+</body>
+</html>
